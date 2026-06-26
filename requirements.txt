@@ -1,0 +1,5 @@
+numpy>=1.26
+scipy>=1.11
+pymc>=5.10
+arviz>=0.17
+pytest>=8.0
